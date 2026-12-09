@@ -38,7 +38,11 @@ Software architecture · Databases · Compilers · Cybersecurity
 
 ## 🌍 Languages
 
+<div align="center">
+
 العربية · Français · English
+
+</div>
 
 ## 📫 Let's connect
 
